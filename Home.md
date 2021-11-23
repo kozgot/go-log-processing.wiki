@@ -4,11 +4,23 @@
 
 The folder structure of the services looks like the following:  
 
-     📁container1-src  
-          📄.devcontainer.json  
-          📄hello.go  
-     📁container2-src  
-          📄.devcontainer.json  
-          📄hello.js  
+     📁parser 
+          📁.devcontainer
+              📄devcontainer.json  
+              📄Dockerfile  
+          📄go.mod
+          ...  
+     📁postprocessor 
+          📁.devcontainer
+              📄devcontainer.json  
+              📄Dockerfile  
+          📄go.mod
+          ...  
+     📁elasticuploader  
+          📁.devcontainer
+              📄devcontainer.json  
+              📄Dockerfile  
+          📄go.mod
+          ...
      📄docker-compose.yml  
 
